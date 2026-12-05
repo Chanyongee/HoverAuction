@@ -3,7 +3,7 @@
 With the Auction House open, **hover a bag item and tap Space** to load it into the sell slot.
 **Tap again while still hovering the same item** to post it. No mouse clicks needed.
 
-- World of Warcraft Retail (Midnight, Interface `120105` / `120100`)
+- World of Warcraft Retail (Midnight, Interface `120107` / `120105` / `120100`)
 - When the cursor is not over a bag item, Space still **jumps** as usual
 - The addon shuts itself off completely while you are in combat
 
